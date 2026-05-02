@@ -1,0 +1,15 @@
+# Compilación y binarios
+build/
+bin/
+obj/
+
+# Archivos de configuración de Qt Creator y CMake
+*.user
+CMakeCache.txt
+CMakeFiles/
+CMakeLists.txt.user
+Makefile
+cmake_install.cmake
+
+# Archivos del sistema
+.DS_Store
